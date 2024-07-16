@@ -15,7 +15,6 @@ Authenticate It!
   - `GET /profile` - Get user profile information (protected route).
 - **Database**: In-memory store or a JSON file.
 
-
 Login Page Component using Tailwind
 
 https://tailwindui.com/components/application-ui/forms/sign-in-forms
@@ -24,4 +23,6 @@ https://tailwindui.com/components/application-ui/forms/sign-in-forms
 Basic Tailwind Setup:
 
 https://www.frontendreference.com/get-started-with-tailwindcss.html
-elcome to the authenticateIt wiki!
+
+Began to create skeleton for mini login app/login component
+Set up file structure
