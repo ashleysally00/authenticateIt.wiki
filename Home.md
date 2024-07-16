@@ -25,4 +25,8 @@ Basic Tailwind Setup:
 https://www.frontendreference.com/get-started-with-tailwindcss.html
 
 Began to create skeleton for mini login app/login component
-Set up file structure
+
+Set up folder structure
+Set up files 
+Began rough draft of code
+
